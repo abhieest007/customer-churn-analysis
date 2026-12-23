@@ -1,0 +1,17 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["customers","call_list","ProjectFolder"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table customers
+ref table call_list
+
+ref cultureInfo en-US
+

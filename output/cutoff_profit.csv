@@ -1,0 +1,39 @@
+offer,cutoff,train_net_middle,test_customers,test_leavers,test_net_low,test_net_middle,test_net_high
+First-year onboarding call,0.05,10271,446,212,-1941,2941,9451
+First-year onboarding call,0.1,10479,442,212,-1909,2973,9483
+First-year onboarding call,0.15,10607,440,212,-1893,2989,9499
+First-year onboarding call,0.2,10836,431,212,-1821,3061,9571
+First-year onboarding call,0.25,11028,421,211,-1743,3132,9632
+First-year onboarding call,0.3,11212,413,211,-1679,3196,9696
+First-year onboarding call,0.35,11502,394,207,-1537,3309,9770
+First-year onboarding call,0.4,12029,362,199,-1300,3488,9873
+First-year onboarding call,0.45,12268,342,195,-1154,3591,9917
+First-year onboarding call,0.5,12468,320,188,-997,3690,9940
+First-year onboarding call,0.55,12565,303,180,-905,3654,9731
+First-year onboarding call,0.6,12585,283,173,-785,3651,9566
+First-year onboarding call,0.65,12316,258,162,-647,3603,9271
+First-year onboarding call,0.7,12253,231,149,-519,3467,8782
+First-year onboarding call,0.75,11571,207,139,-401,3364,8385
+First-year onboarding call,0.8,10647,168,122,-226,3127,7597
+First-year onboarding call,0.85,7695,85,72,32,2166,5013
+First-year onboarding call,0.9,1825,14,12,17,403,918
+First-year onboarding call,0.95,0,0,0,0,0,0
+Offer annual plan discount,0.05,-5647,417,140,-6115,-1950,3604
+Offer annual plan discount,0.1,-5575,414,140,-6100,-1935,3618
+Offer annual plan discount,0.15,-5330,405,139,-6042,-1884,3660
+Offer annual plan discount,0.2,-5019,390,138,-5902,-1773,3733
+Offer annual plan discount,0.25,-4677,368,134,-5717,-1666,3734
+Offer annual plan discount,0.3,-4162,351,129,-5545,-1569,3732
+Offer annual plan discount,0.35,-3777,334,126,-5309,-1393,3829
+Offer annual plan discount,0.4,-3019,320,123,-5141,-1284,3859
+Offer annual plan discount,0.45,-2431,296,119,-4781,-1018,4000
+Offer annual plan discount,0.5,-1886,278,114,-4508,-860,4004
+Offer annual plan discount,0.55,-1237,249,107,-4081,-626,3981
+Offer annual plan discount,0.6,-737,218,97,-3574,-464,3684
+Offer annual plan discount,0.65,38,184,92,-2957,25,4002
+Offer annual plan discount,0.7,601,145,77,-2307,210,3565
+Offer annual plan discount,0.75,1197,108,63,-1681,413,3204
+Offer annual plan discount,0.8,376,62,43,-904,524,2429
+Offer annual plan discount,0.85,267,14,11,-193,188,696
+Offer annual plan discount,0.9,90,0,0,0,0,0
+Offer annual plan discount,0.95,0,0,0,0,0,0

@@ -1,0 +1,17 @@
+# Data: download from Kaggle, then run scripts/clean.py (see README)
+data/*
+!data/.gitkeep
+
+# Rebuilt by scripts/train.py
+output/model.joblib
+
+# Personal preparation notes
+docs/interview_notes.md
+docs/portfolio_text.md
+docs/demo_video_script.md
+docs/churn_project_guide.pdf
+
+__pycache__/
+.ipynb_checkpoints/
+**/.pbi/
+~$*

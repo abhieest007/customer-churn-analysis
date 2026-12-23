@@ -1,0 +1,161 @@
+table customers
+	lineageTag: f874367d-c404-4b6b-9d21-1126675fe9a4
+
+	measure 'Total Customers' = COUNTROWS(customers)
+		formatString: #,0
+		lineageTag: 2e17d28f-ff73-46a6-bddf-ba2496ba1f9b
+
+	measure 'Churn Rate' = DIVIDE(CALCULATE(COUNTROWS(customers), KEEPFILTERS(customers[Churn] = "Yes")), COUNTROWS(customers))
+		formatString: 0.0%
+		lineageTag: a4ae4e24-d2d9-406d-a977-e0a71dc3b0e1
+
+	measure 'Monthly Revenue Lost' = CALCULATE(SUM(customers[MonthlyCharges]), KEEPFILTERS(customers[Churn] = "Yes"))
+		formatString: \$#,0
+		lineageTag: 44187cb1-20cf-411d-81f2-aa13a3fe2898
+
+	measure 'Customers Lost' = CALCULATE(COUNTROWS(customers), KEEPFILTERS(customers[Churn] = "Yes"))
+		formatString: #,0
+		lineageTag: 7b3ea854-7564-4ac8-8682-df4320cb5fbb
+
+	column 'Tenure Band' = SWITCH(TRUE(), customers[tenure] <= 12, "0-12", customers[tenure] <= 24, "13-24", customers[tenure] <= 48, "25-48", "49+")
+		dataType: string
+		lineageTag: ba0e65bb-8f1b-4a07-8944-5208b6c5cded
+		summarizeBy: none
+
+	column customerID
+		dataType: string
+		lineageTag: f43cbc9c-2bfb-42bf-979c-e3bb9edcc073
+		summarizeBy: none
+		sourceColumn: customerID
+
+	column gender
+		dataType: string
+		lineageTag: 88376a77-90d4-42af-bfc8-259fdbd4ecb2
+		summarizeBy: none
+		sourceColumn: gender
+
+	column SeniorCitizen
+		dataType: int64
+		lineageTag: db638f29-6866-44eb-869f-9410f8bb32c2
+		summarizeBy: none
+		sourceColumn: SeniorCitizen
+
+	column Partner
+		dataType: string
+		lineageTag: 6b0f2e95-b2dc-4767-9f25-9dc6e0950112
+		summarizeBy: none
+		sourceColumn: Partner
+
+	column Dependents
+		dataType: string
+		lineageTag: b70c6403-1996-4a01-823c-2a94517651cc
+		summarizeBy: none
+		sourceColumn: Dependents
+
+	column tenure
+		dataType: int64
+		lineageTag: 2558b64e-44ba-4f6a-9aea-0f812020ad58
+		summarizeBy: none
+		sourceColumn: tenure
+
+	column PhoneService
+		dataType: string
+		lineageTag: f03f4bc7-53dd-414b-9992-529e44cfd4bd
+		summarizeBy: none
+		sourceColumn: PhoneService
+
+	column MultipleLines
+		dataType: string
+		lineageTag: 968d17a6-eeed-4a65-bafc-775f4e64e6cb
+		summarizeBy: none
+		sourceColumn: MultipleLines
+
+	column InternetService
+		dataType: string
+		lineageTag: e64ee4ab-334d-44a3-81da-391c8394e8e0
+		summarizeBy: none
+		sourceColumn: InternetService
+
+	column OnlineSecurity
+		dataType: string
+		lineageTag: 3c8b5f16-a616-4382-9e43-9df4e70f099b
+		summarizeBy: none
+		sourceColumn: OnlineSecurity
+
+	column OnlineBackup
+		dataType: string
+		lineageTag: a88bd67d-0047-415a-bcf6-9f7c68dec25b
+		summarizeBy: none
+		sourceColumn: OnlineBackup
+
+	column DeviceProtection
+		dataType: string
+		lineageTag: 79b86050-484c-4687-9561-23639bc1571e
+		summarizeBy: none
+		sourceColumn: DeviceProtection
+
+	column TechSupport
+		dataType: string
+		lineageTag: e0e080fb-5326-4f69-b3d7-a18375ed92d7
+		summarizeBy: none
+		sourceColumn: TechSupport
+
+	column StreamingTV
+		dataType: string
+		lineageTag: e470b600-c6f0-4dca-a8c0-c6dace351e80
+		summarizeBy: none
+		sourceColumn: StreamingTV
+
+	column StreamingMovies
+		dataType: string
+		lineageTag: 467dcf6e-9f9c-4cda-aba2-85ad2512ab8e
+		summarizeBy: none
+		sourceColumn: StreamingMovies
+
+	column Contract
+		dataType: string
+		lineageTag: 74d51deb-2fd2-4b19-98a7-2d6b6fa4399c
+		summarizeBy: none
+		sourceColumn: Contract
+
+	column PaperlessBilling
+		dataType: string
+		lineageTag: fa435369-0132-43b7-b95d-9c7f3f4b2e7e
+		summarizeBy: none
+		sourceColumn: PaperlessBilling
+
+	column PaymentMethod
+		dataType: string
+		lineageTag: f50d00be-2dfa-4086-9a91-b15906adbc9e
+		summarizeBy: none
+		sourceColumn: PaymentMethod
+
+	column MonthlyCharges
+		dataType: double
+		formatString: \$#,0.00
+		lineageTag: e7625b42-01c3-4f24-8ffb-fff2b33a849c
+		summarizeBy: none
+		sourceColumn: MonthlyCharges
+
+	column TotalCharges
+		dataType: double
+		lineageTag: 9468f3a6-eae7-45e7-867a-b305e9788e14
+		summarizeBy: none
+		sourceColumn: TotalCharges
+
+	column Churn
+		dataType: string
+		lineageTag: 9ecd4ae5-6525-49a5-81de-95a3973b9be9
+		summarizeBy: none
+		sourceColumn: Churn
+
+	partition customers = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ProjectFolder & "\data\customers.csv"), [Delimiter=",", Encoding=65001]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"customerID", type text}, {"gender", type text}, {"SeniorCitizen", Int64.Type}, {"Partner", type text}, {"Dependents", type text}, {"tenure", Int64.Type}, {"PhoneService", type text}, {"MultipleLines", type text}, {"InternetService", type text}, {"OnlineSecurity", type text}, {"OnlineBackup", type text}, {"DeviceProtection", type text}, {"TechSupport", type text}, {"StreamingTV", type text}, {"StreamingMovies", type text}, {"Contract", type text}, {"PaperlessBilling", type text}, {"PaymentMethod", type text}, {"MonthlyCharges", type number}, {"TotalCharges", type number}, {"Churn", type text}}, "en-US")
+				in
+				    Typed
+

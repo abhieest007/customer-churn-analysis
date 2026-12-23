@@ -1,0 +1,5 @@
+expression ProjectFolder = "C:\Users\ASUS\OneDrive\Desktop\BA&DA" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: f71e6580-ca6a-4541-b869-4f900fad2c40
+
+	annotation PBI_ResultType = Text
+

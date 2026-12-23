@@ -1,0 +1,272 @@
+customerID,risk_score,MonthlyCharges,Contract,tenure,action
+7024-OHCCK,0.931,93.85,Month-to-month,2,First-year onboarding call
+4910-GMJOT,0.921,94.6,Month-to-month,1,First-year onboarding call
+2545-EBUPK,0.92,84.05,Month-to-month,2,First-year onboarding call
+5192-EBGOV,0.918,85.7,Month-to-month,1,First-year onboarding call
+3988-RQIXO,0.918,91.3,Month-to-month,1,First-year onboarding call
+5277-ZLOOR,0.916,85.55,Month-to-month,2,First-year onboarding call
+9282-IZGQK,0.908,85.0,Month-to-month,1,First-year onboarding call
+9061-TIHDA,0.906,95.25,Month-to-month,13,Offer annual plan discount
+4695-WJZUE,0.905,88.55,Month-to-month,2,First-year onboarding call
+1724-BQUHA,0.905,89.5,Month-to-month,5,First-year onboarding call
+2034-GDRCN,0.9,90.4,Month-to-month,2,First-year onboarding call
+4102-OQUPX,0.9,74.4,Month-to-month,1,First-year onboarding call
+3068-OMWZA,0.899,88.8,Month-to-month,1,First-year onboarding call
+2725-KXXWT,0.899,90.75,Month-to-month,1,First-year onboarding call
+6328-ZPBGN,0.898,95.15,Month-to-month,11,First-year onboarding call
+0970-ETWGE,0.898,89.55,Month-to-month,1,First-year onboarding call
+0702-PGIBZ,0.895,101.7,Month-to-month,4,First-year onboarding call
+4273-MBHYA,0.891,89.35,Month-to-month,1,First-year onboarding call
+7228-OMTPN,0.89,88.45,Month-to-month,4,First-year onboarding call
+6161-UUUTA,0.889,79.9,Month-to-month,3,First-year onboarding call
+6892-EZDTG,0.888,91.65,Month-to-month,4,First-year onboarding call
+4415-IJZTP,0.887,74.5,Month-to-month,1,First-year onboarding call
+1618-CFHME,0.884,75.9,Month-to-month,2,First-year onboarding call
+5834-ASPWA,0.883,75.45,Month-to-month,1,First-year onboarding call
+1304-NECVQ,0.883,78.55,Month-to-month,2,First-year onboarding call
+9124-LHCJQ,0.883,85.45,Month-to-month,1,First-year onboarding call
+1455-UGQVH,0.882,98.5,Month-to-month,10,First-year onboarding call
+9402-ORRAH,0.882,91.5,Month-to-month,15,Offer annual plan discount
+7130-VTEWQ,0.881,75.75,Month-to-month,8,First-year onboarding call
+2868-MZAGQ,0.881,79.25,Month-to-month,1,First-year onboarding call
+6615-NGGZJ,0.881,100.55,Month-to-month,14,Offer annual plan discount
+0637-KVDLV,0.88,76.5,Month-to-month,2,First-year onboarding call
+4927-WWOOZ,0.88,91.45,Month-to-month,2,First-year onboarding call
+8337-UPOAQ,0.879,89.8,Month-to-month,10,First-year onboarding call
+9094-AZPHK,0.879,100.15,Month-to-month,15,Offer annual plan discount
+8644-XLFBW,0.878,71.65,Month-to-month,1,First-year onboarding call
+4342-HENTK,0.878,70.65,Month-to-month,2,First-year onboarding call
+5357-TZHPP,0.878,84.4,Month-to-month,9,First-year onboarding call
+4929-XIHVW,0.878,95.5,Month-to-month,2,First-year onboarding call
+4060-LDNLU,0.878,96.2,Month-to-month,7,First-year onboarding call
+7858-GTZSP,0.877,86.55,Month-to-month,12,First-year onboarding call
+9300-RENDD,0.876,79.95,Month-to-month,1,First-year onboarding call
+8242-SOQUO,0.876,84.7,Month-to-month,5,First-year onboarding call
+7969-AULMZ,0.876,97.35,Month-to-month,21,Offer annual plan discount
+7294-TMAOP,0.876,90.55,Month-to-month,1,First-year onboarding call
+4210-QFJMF,0.875,79.15,Month-to-month,4,First-year onboarding call
+3198-VELRD,0.874,84.75,Month-to-month,3,First-year onboarding call
+5955-ERIHD,0.873,94.7,Month-to-month,18,Offer annual plan discount
+9279-CJEOJ,0.873,95.4,Month-to-month,21,Offer annual plan discount
+3096-GKWEB,0.873,94.75,Month-to-month,18,Offer annual plan discount
+4597-NUCQV,0.873,101.25,Month-to-month,24,Offer annual plan discount
+6941-PMGEP,0.872,80.0,Month-to-month,5,First-year onboarding call
+1628-BIZYP,0.872,85.0,Month-to-month,1,First-year onboarding call
+6857-VWJDT,0.872,95.65,Month-to-month,1,First-year onboarding call
+1977-STDKI,0.871,73.0,Month-to-month,1,First-year onboarding call
+2462-XIIJB,0.871,92.5,Month-to-month,5,First-year onboarding call
+2495-INZWQ,0.871,44.55,Month-to-month,4,First-year onboarding call
+4806-KEXQR,0.871,79.9,Month-to-month,4,First-year onboarding call
+8083-YTZES,0.87,74.35,Month-to-month,4,First-year onboarding call
+7180-PISOG,0.87,74.5,Month-to-month,1,First-year onboarding call
+2985-FMWYF,0.869,93.5,Month-to-month,23,Offer annual plan discount
+0680-DFNNY,0.868,101.1,Month-to-month,15,Offer annual plan discount
+5919-TMRGD,0.867,79.35,Month-to-month,1,First-year onboarding call
+0841-NULXI,0.867,35.55,Month-to-month,1,First-year onboarding call
+9897-KXHCM,0.866,80.3,Month-to-month,3,First-year onboarding call
+9957-YODKZ,0.864,80.8,Month-to-month,6,First-year onboarding call
+2761-OCIAX,0.864,74.7,Month-to-month,2,First-year onboarding call
+3746-EUBYR,0.864,74.6,Month-to-month,1,First-year onboarding call
+1579-KLYDT,0.862,90.45,Month-to-month,7,First-year onboarding call
+1640-PLFMP,0.861,70.25,Month-to-month,1,First-year onboarding call
+7145-FEJWU,0.861,105.3,Month-to-month,12,First-year onboarding call
+9507-EXLTT,0.861,79.35,Month-to-month,1,First-year onboarding call
+0328-GRPMV,0.861,70.1,Month-to-month,1,First-year onboarding call
+9185-TQCVP,0.86,85.15,Month-to-month,14,Offer annual plan discount
+0220-EBGCE,0.859,85.85,Month-to-month,2,First-year onboarding call
+5186-SAMNZ,0.857,69.5,Month-to-month,1,First-year onboarding call
+8835-VSDSE,0.857,70.7,Month-to-month,2,First-year onboarding call
+3721-CNEYS,0.857,70.95,Month-to-month,2,First-year onboarding call
+7638-QVMVY,0.856,79.0,Month-to-month,7,First-year onboarding call
+1219-NNDDO,0.856,76.85,Month-to-month,9,First-year onboarding call
+6502-MJQAE,0.855,69.6,Month-to-month,1,First-year onboarding call
+9633-XQABV,0.853,70.25,Month-to-month,3,First-year onboarding call
+7354-OIJLX,0.853,75.85,Month-to-month,9,First-year onboarding call
+5928-QLDHB,0.852,76.25,Month-to-month,9,First-year onboarding call
+8800-JOOCF,0.852,84.05,Month-to-month,12,First-year onboarding call
+3049-NDXFL,0.852,85.8,Month-to-month,1,First-year onboarding call
+2880-FPNAE,0.851,74.2,Month-to-month,2,First-year onboarding call
+9330-IJWIO,0.851,100.35,Month-to-month,13,Offer annual plan discount
+1342-JPNKI,0.851,86.05,Month-to-month,10,First-year onboarding call
+4132-KALRO,0.85,100.85,Month-to-month,4,First-year onboarding call
+2929-ERCFZ,0.85,94.2,Month-to-month,8,First-year onboarding call
+5393-RXQSZ,0.849,79.6,Month-to-month,1,First-year onboarding call
+2379-ENZGV,0.848,84.85,Month-to-month,6,First-year onboarding call
+8699-ASUFO,0.848,74.4,Month-to-month,7,First-year onboarding call
+1112-CUNAO,0.847,89.85,Month-to-month,15,Offer annual plan discount
+3629-ZNKXA,0.847,101.8,Month-to-month,17,Offer annual plan discount
+5134-IKDAY,0.846,69.8,Month-to-month,1,First-year onboarding call
+8648-PFRMP,0.846,46.35,Month-to-month,14,Offer annual plan discount
+5569-KGJHX,0.845,85.35,Month-to-month,9,First-year onboarding call
+7912-SYRQT,0.844,75.1,Month-to-month,7,First-year onboarding call
+0306-JAELE,0.844,96.1,Month-to-month,5,First-year onboarding call
+1024-GUALD,0.843,24.8,Month-to-month,1,First-year onboarding call
+1853-UDXBW,0.841,70.0,Month-to-month,1,First-year onboarding call
+1465-VINDH,0.841,102.1,Month-to-month,10,First-year onboarding call
+5348-CAGXB,0.841,89.55,Month-to-month,12,First-year onboarding call
+9102-IAYHT,0.841,85.45,Month-to-month,17,Offer annual plan discount
+1226-IENZN,0.84,78.75,Month-to-month,16,Offer annual plan discount
+6198-ZFIOJ,0.84,75.6,Month-to-month,5,First-year onboarding call
+6899-PPEEA,0.84,96.55,Month-to-month,37,Offer annual plan discount
+6087-MVHJH,0.839,88.45,Month-to-month,16,Offer annual plan discount
+5119-NZPTV,0.839,70.1,Month-to-month,2,First-year onboarding call
+2430-USGXP,0.837,101.05,Month-to-month,24,Offer annual plan discount
+3841-CONLJ,0.837,35.0,Month-to-month,1,First-year onboarding call
+5442-UTCVD,0.836,91.85,Month-to-month,3,First-year onboarding call
+0455-XFASS,0.836,69.55,Month-to-month,3,First-year onboarding call
+4686-UXDML,0.835,99.85,Month-to-month,21,Offer annual plan discount
+2058-DCJBE,0.835,69.75,Month-to-month,5,First-year onboarding call
+3001-UNBTL,0.834,103.95,Month-to-month,29,Offer annual plan discount
+2905-KFQUV,0.833,70.4,Month-to-month,2,First-year onboarding call
+1496-GGSUK,0.832,25.7,Month-to-month,1,First-year onboarding call
+6060-DRTNL,0.832,84.85,Month-to-month,5,First-year onboarding call
+9133-AYJZG,0.83,98.7,Month-to-month,23,Offer annual plan discount
+6595-YGXIT,0.829,88.95,Month-to-month,25,Offer annual plan discount
+0148-DCDOS,0.828,94.7,Month-to-month,25,Offer annual plan discount
+8714-CTZJW,0.828,82.85,Month-to-month,4,First-year onboarding call
+8485-GJCDN,0.828,69.05,Month-to-month,5,First-year onboarding call
+0923-PNFUB,0.827,83.75,Month-to-month,3,First-year onboarding call
+3990-QYKBE,0.826,92.5,Month-to-month,37,Offer annual plan discount
+3177-LASXD,0.826,71.35,Month-to-month,1,First-year onboarding call
+7240-ETPTR,0.825,48.75,Month-to-month,9,First-year onboarding call
+9129-UXERG,0.822,103.6,Month-to-month,18,Offer annual plan discount
+4873-ILOLJ,0.821,90.35,Month-to-month,24,Offer annual plan discount
+3992-YWPKO,0.821,109.9,Month-to-month,6,First-year onboarding call
+6140-QNRQQ,0.821,71.55,Month-to-month,1,First-year onboarding call
+8042-JVNFH,0.82,71.35,Month-to-month,1,First-year onboarding call
+4039-HEUNW,0.82,96.5,Month-to-month,36,Offer annual plan discount
+2840-XANRC,0.819,93.15,Month-to-month,24,Offer annual plan discount
+5117-IFGPS,0.817,84.3,Month-to-month,29,Offer annual plan discount
+3143-JQEGI,0.815,88.35,Month-to-month,13,Offer annual plan discount
+5138-WVKYJ,0.814,98.55,Month-to-month,10,First-year onboarding call
+9912-GVSEQ,0.812,93.85,Month-to-month,26,Offer annual plan discount
+6400-BWQKW,0.81,79.05,Month-to-month,6,First-year onboarding call
+1891-UAWWU,0.81,90.8,Month-to-month,20,Offer annual plan discount
+7802-EFKNY,0.806,24.95,Month-to-month,5,First-year onboarding call
+2845-AFFTX,0.805,99.8,Month-to-month,41,Offer annual plan discount
+9600-UDOPK,0.805,94.05,Month-to-month,30,Offer annual plan discount
+3877-JRJIP,0.803,59.85,Month-to-month,1,First-year onboarding call
+9638-JIQYA,0.803,24.9,Month-to-month,2,First-year onboarding call
+4290-BSXUX,0.802,79.65,Month-to-month,3,First-year onboarding call
+3496-LFSZU,0.802,70.5,Month-to-month,4,First-year onboarding call
+0524-IAVZO,0.801,85.0,Month-to-month,30,Offer annual plan discount
+3269-ATYWD,0.8,95.65,Month-to-month,39,Offer annual plan discount
+5219-YIPTK,0.8,104.4,Month-to-month,33,Offer annual plan discount
+9167-APMXZ,0.799,84.15,Month-to-month,22,Offer annual plan discount
+6910-HADCM,0.799,76.35,Month-to-month,1,First-year onboarding call
+1666-JXLKU,0.798,100.05,Month-to-month,37,Offer annual plan discount
+9050-QLROH,0.798,90.7,Month-to-month,18,Offer annual plan discount
+0689-NKYLF,0.798,83.2,Month-to-month,13,Offer annual plan discount
+6956-SMUCM,0.798,99.0,Month-to-month,3,First-year onboarding call
+6692-UDPJC,0.797,91.65,Month-to-month,14,Offer annual plan discount
+9947-OTFQU,0.797,74.4,Month-to-month,15,Offer annual plan discount
+8949-JTMAY,0.796,98.6,Month-to-month,29,Offer annual plan discount
+0876-WDUUZ,0.795,85.4,Month-to-month,5,First-year onboarding call
+8393-DLHGA,0.792,95.9,Month-to-month,25,Offer annual plan discount
+6900-PXRMS,0.791,105.75,Month-to-month,26,Offer annual plan discount
+6877-LGWXO,0.791,78.55,Month-to-month,18,Offer annual plan discount
+9874-QLCLH,0.791,104.2,Month-to-month,17,Offer annual plan discount
+4881-JVQOD,0.791,34.55,Month-to-month,10,First-year onboarding call
+9907-SWKKF,0.79,25.05,Month-to-month,1,First-year onboarding call
+3346-BRMIS,0.788,48.35,Month-to-month,18,Offer annual plan discount
+8008-HAWED,0.788,50.75,Month-to-month,14,Offer annual plan discount
+5759-RCVCB,0.787,35.2,Month-to-month,3,First-year onboarding call
+2868-SNELZ,0.787,80.6,Month-to-month,2,First-year onboarding call
+7598-UAASY,0.786,76.4,Month-to-month,2,First-year onboarding call
+2424-WVHPL,0.786,74.7,Month-to-month,1,First-year onboarding call
+7410-YTJIK,0.785,75.45,Month-to-month,7,First-year onboarding call
+5144-TVGLP,0.785,94.75,Month-to-month,38,Offer annual plan discount
+8120-JDCAM,0.783,69.55,Month-to-month,4,First-year onboarding call
+0511-JTEOY,0.783,71.1,Month-to-month,1,First-year onboarding call
+0311-UNPFF,0.782,88.8,Month-to-month,26,Offer annual plan discount
+8818-DOPVL,0.782,104.45,Month-to-month,46,Offer annual plan discount
+3627-FCRDW,0.781,71.0,Month-to-month,9,First-year onboarding call
+9658-WYUFB,0.781,94.4,Month-to-month,17,Offer annual plan discount
+7176-WIONM,0.78,49.85,Month-to-month,12,First-year onboarding call
+8844-TONUD,0.78,96.65,Month-to-month,13,Offer annual plan discount
+3063-QFSZL,0.78,55.4,Month-to-month,1,First-year onboarding call
+0654-HMSHN,0.778,104.4,Month-to-month,21,Offer annual plan discount
+8020-BWHYL,0.778,75.3,Month-to-month,15,Offer annual plan discount
+8637-XJIVR,0.778,78.95,Month-to-month,12,First-year onboarding call
+1212-GLHMD,0.778,86.05,Month-to-month,3,First-year onboarding call
+4729-XKASR,0.778,24.75,Month-to-month,1,First-year onboarding call
+9540-JYROE,0.778,70.1,Month-to-month,8,First-year onboarding call
+4137-BTIKL,0.777,90.75,Month-to-month,2,First-year onboarding call
+7137-RYLPP,0.777,85.7,Month-to-month,37,Offer annual plan discount
+9779-DPNEJ,0.776,80.15,Month-to-month,22,Offer annual plan discount
+4587-NUKOX,0.776,79.1,Month-to-month,3,First-year onboarding call
+5914-DVBWJ,0.774,85.45,Month-to-month,18,Offer annual plan discount
+7562-GSUHK,0.772,93.2,Month-to-month,16,Offer annual plan discount
+1335-NTIUC,0.771,24.95,Month-to-month,9,First-year onboarding call
+3966-HRMZA,0.77,75.05,Month-to-month,3,First-year onboarding call
+4183-MYFRB,0.766,90.05,Month-to-month,21,Offer annual plan discount
+8128-YVJRG,0.765,79.65,Month-to-month,7,First-year onboarding call
+6284-AHOOQ,0.764,90.5,Month-to-month,22,Offer annual plan discount
+3003-CMDUU,0.763,95.15,Month-to-month,25,Offer annual plan discount
+5960-MVTUK,0.761,29.75,Month-to-month,3,First-year onboarding call
+2603-HVKCG,0.76,101.4,Month-to-month,31,Offer annual plan discount
+0221-WMXNQ,0.76,75.35,Month-to-month,4,First-year onboarding call
+3088-LHEFH,0.759,79.0,Month-to-month,11,First-year onboarding call
+9625-QSTYE,0.758,81.15,Month-to-month,13,Offer annual plan discount
+8938-UMKPI,0.758,106.4,Month-to-month,47,Offer annual plan discount
+7924-GJZFI,0.757,69.3,Month-to-month,25,Offer annual plan discount
+3167-SNQPL,0.756,101.15,Month-to-month,38,Offer annual plan discount
+8445-DNBAE,0.754,50.05,Month-to-month,1,First-year onboarding call
+1866-OBPNR,0.753,74.6,Month-to-month,1,First-year onboarding call
+5364-EVNIB,0.75,79.8,Month-to-month,13,Offer annual plan discount
+7734-DBOAI,0.748,40.1,Month-to-month,1,First-year onboarding call
+5600-KTXFM,0.747,69.95,Month-to-month,2,First-year onboarding call
+6778-YSNIH,0.746,59.0,Month-to-month,2,First-year onboarding call
+2696-NARTR,0.746,73.85,Month-to-month,11,First-year onboarding call
+4503-BDXBD,0.744,74.95,Month-to-month,11,First-year onboarding call
+2018-PZKMU,0.743,103.1,Month-to-month,9,First-year onboarding call
+0772-GYEQQ,0.742,88.35,Month-to-month,3,First-year onboarding call
+6652-YFFJO,0.741,64.9,Month-to-month,11,First-year onboarding call
+6128-CZOMY,0.739,45.65,Month-to-month,1,First-year onboarding call
+3130-ICDUP,0.739,80.55,Month-to-month,2,First-year onboarding call
+3806-DXQOM,0.736,33.65,Month-to-month,4,First-year onboarding call
+1624-WOIWJ,0.734,84.7,Month-to-month,10,First-year onboarding call
+4741-WWJQZ,0.73,80.15,Month-to-month,2,First-year onboarding call
+6542-LWGXJ,0.73,25.0,Month-to-month,3,First-year onboarding call
+8705-WZCYL,0.73,44.8,Month-to-month,1,First-year onboarding call
+3866-MDTUB,0.728,70.75,Month-to-month,2,First-year onboarding call
+2070-FNEXE,0.716,76.45,Month-to-month,7,First-year onboarding call
+9889-TMAHG,0.716,100.3,Month-to-month,8,First-year onboarding call
+8364-TRMMK,0.715,50.65,Month-to-month,3,First-year onboarding call
+4116-TZAQJ,0.714,74.25,Month-to-month,9,First-year onboarding call
+5122-CYFXA,0.713,75.3,Month-to-month,3,First-year onboarding call
+4361-JEIVL,0.706,44.4,Month-to-month,1,First-year onboarding call
+3671-SHRSP,0.701,80.6,Month-to-month,4,First-year onboarding call
+8180-AKMJV,0.7,44.55,Month-to-month,1,First-year onboarding call
+7159-FVYPK,0.697,69.15,Month-to-month,3,First-year onboarding call
+5349-AZPEW,0.693,25.05,Month-to-month,5,First-year onboarding call
+3932-CMDTD,0.693,105.65,One year,4,First-year onboarding call
+0804-XBFBV,0.688,25.2,Month-to-month,11,First-year onboarding call
+0096-BXERS,0.687,50.35,Month-to-month,6,First-year onboarding call
+3969-GYXEL,0.687,76.4,Month-to-month,11,First-year onboarding call
+5673-TIYIB,0.683,40.4,Month-to-month,2,First-year onboarding call
+2275-RBYQS,0.683,45.4,Month-to-month,1,First-year onboarding call
+9714-EDSUC,0.68,94.9,Month-to-month,4,First-year onboarding call
+3566-HJGPK,0.675,45.55,Month-to-month,1,First-year onboarding call
+4537-DKTAL,0.672,45.55,Month-to-month,2,First-year onboarding call
+1816-FLZDK,0.671,29.15,Month-to-month,1,First-year onboarding call
+8064-RAVOH,0.669,49.85,Month-to-month,1,First-year onboarding call
+4671-LXRDQ,0.664,45.0,Month-to-month,2,First-year onboarding call
+7404-JLKQG,0.659,57.55,Month-to-month,3,First-year onboarding call
+2826-DXLQO,0.658,29.8,Month-to-month,7,First-year onboarding call
+2792-LSHWX,0.658,83.4,Month-to-month,1,First-year onboarding call
+1304-BCCFO,0.654,70.05,Month-to-month,9,First-year onboarding call
+4607-CHPCA,0.651,90.4,One year,25,Courtesy check-in
+1355-KUSBG,0.649,48.8,Month-to-month,7,First-year onboarding call
+9667-TKTVZ,0.641,54.35,Month-to-month,2,First-year onboarding call
+3658-KIBGF,0.629,54.9,Month-to-month,1,First-year onboarding call
+7377-DMMRI,0.625,47.8,Month-to-month,2,First-year onboarding call
+7252-NTGSS,0.621,45.15,Month-to-month,1,First-year onboarding call
+8887-IPQNC,0.62,44.25,Month-to-month,7,First-year onboarding call
+5649-VUKMC,0.619,95.5,One year,12,First-year onboarding call
+6789-HJBWG,0.616,49.4,Month-to-month,12,First-year onboarding call
+7593-XFKDI,0.613,46.3,Month-to-month,1,First-year onboarding call
+4226-KKDON,0.609,66.65,Month-to-month,8,First-year onboarding call
+9795-VOWON,0.606,24.35,One year,7,First-year onboarding call
+2014-MKGMH,0.605,101.1,One year,46,Courtesy check-in
+1794-HBQTJ,0.603,48.6,Month-to-month,1,First-year onboarding call

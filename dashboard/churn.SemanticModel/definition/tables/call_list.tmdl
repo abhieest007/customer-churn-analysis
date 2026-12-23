@@ -1,0 +1,59 @@
+table call_list
+	lineageTag: a835f634-608a-4113-aab3-ffc9e820ad84
+
+	measure 'Customers to Call' = COUNTROWS(call_list)
+		formatString: #,0
+		lineageTag: 4ea62a03-9c23-46c1-a5fc-15be59894ed0
+
+	measure 'Revenue at Risk' = SUM(call_list[MonthlyCharges])
+		formatString: \$#,0
+		lineageTag: 8925ce48-ce27-4110-9a9b-626c66913df7
+
+	column customerID
+		dataType: string
+		lineageTag: 6d3115fd-339c-43d2-8840-28695b1b260f
+		summarizeBy: none
+		sourceColumn: customerID
+
+	column risk_score
+		dataType: double
+		formatString: 0.00
+		lineageTag: 7af00eda-ce6a-4ae1-aed1-64edb92dca8a
+		summarizeBy: none
+		sourceColumn: risk_score
+
+	column MonthlyCharges
+		dataType: double
+		formatString: \$#,0.00
+		lineageTag: 81c31b25-7a92-413a-a157-6884320ab792
+		summarizeBy: none
+		sourceColumn: MonthlyCharges
+
+	column Contract
+		dataType: string
+		lineageTag: bc26b1bd-1245-4c87-a7a8-39978e69f5d9
+		summarizeBy: none
+		sourceColumn: Contract
+
+	column tenure
+		dataType: int64
+		lineageTag: 472a03ce-e3b1-4585-93ed-6509729ad68d
+		summarizeBy: none
+		sourceColumn: tenure
+
+	column action
+		dataType: string
+		lineageTag: 888880da-ac43-4c7f-8059-22c5f53970e8
+		summarizeBy: none
+		sourceColumn: action
+
+	partition call_list = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ProjectFolder & "\output\call_list.csv"), [Delimiter=",", Encoding=65001]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"customerID", type text}, {"risk_score", type number}, {"MonthlyCharges", type number}, {"Contract", type text}, {"tenure", Int64.Type}, {"action", type text}}, "en-US")
+				in
+				    Typed
+
